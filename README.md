@@ -58,7 +58,7 @@ Saya suka membangun proyek yang memadukan **backend kuat** dan **UI futuristik**
 <p>Sebuah aplikasi web canggih yang dirancang untuk mengunduh media dari berbagai platform sosial dengan mudah. Dibangun dengan teknologi modern, antarmuka futuristik, dan fitur-fitur kuat seperti unduhan massal dan riwayat. Disini mudah pengoperasian nya, dan yang paling penting tidak ada iklan atau ads yang menggangu atau tiba tiba pindah ke link lain seperti yang di sebelah. Tetapi untuk download YouTube masih sedikit error.
 </p>
 <p align="center">
-<a href="https://github.com/JeanoAlexander/AI-Downloader"><b>Lihat Kode [PRIVATE]</b></a> | <a href="https://ai-downloader.erichdegeruchaff.my.id"><b>Live Demo [FREE AND PUBLIC]</b></a>
+<a href="https://github.com/JeanoAlexander/AI-Downloader"><b>Lihat Kode [PRIVATE]</b></a> | <a href="https://jeanosoft-downloader.lovable.app"><b>Live Demo [FREE AND PUBLIC]</b></a>
 </p>
 </td>
 <td width="50%" valign="top">
